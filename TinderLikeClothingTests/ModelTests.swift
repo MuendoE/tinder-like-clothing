@@ -2,6 +2,20 @@ import Foundation
 import Testing
 @testable import TinderLikeClothing
 
+@Suite("Money")
+struct MoneyTests {
+    @Test(arguments: [
+        (54_999, "R549.99"),
+        (269_999, "R2,699.99"),
+        (99_00, "R99.00"),
+        (0, "R0.00"),
+        (1_000_000_00, "R1,000,000.00"),
+    ])
+    func formatsAsRand(cents: Int, expected: String) {
+        #expect(Money.format(cents) == expected)
+    }
+}
+
 @Suite("Product filter")
 struct ProductFilterTests {
     let mensShirt = makeProduct("m", department: .men, category: .tops)

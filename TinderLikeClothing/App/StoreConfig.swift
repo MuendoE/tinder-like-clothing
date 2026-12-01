@@ -6,11 +6,13 @@ enum StoreConfig {
     /// The home-screen name is `INFOPLIST_KEY_CFBundleDisplayName` in the project build settings.
     static let storeName = "Crimson Closet"
 
-    /// ISO 4217 code used to format every price in the app.
-    static let currencyCode = "USD"
+    /// ISO 4217 code for every price in the app (South African rand).
+    static let currencyCode = "ZAR"
+    /// Shown before every price, e.g. "R549.99". Prices look the same whatever region the phone is set to.
+    static let currencySymbol = "R"
 
-    /// Orders at or above this subtotal get free standard delivery.
-    static let freeDeliveryThresholdCents = 100_00
-    static let standardDeliveryCents = 4_99
-    static let expressDeliveryCents = 12_99
+    /// Orders at or above this subtotal get free standard delivery (R750).
+    static let freeDeliveryThresholdCents = 750_00
+    static let standardDeliveryCents = 99_00
+    static let expressDeliveryCents = 199_00
 }

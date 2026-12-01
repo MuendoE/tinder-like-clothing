@@ -2,7 +2,7 @@
 
 A swipe-to-shop iPhone app for a clothing store. Shoppers swipe through products one card at a time: **right to save** an item to their wishlist, **left to pass**, or tap the **bag** button to add it straight to their bag in their size. Filters narrow the deck to Men, Women, or a category like Trousers or Accessories, and a checkout flow turns the bag into an order.
 
-Built in SwiftUI with a crimson (`#DC143C`) and white theme. The demo storefront is called **Crimson Closet**, a placeholder name you can change in one line.
+Built in SwiftUI with a crimson (`#DC143C`) and white theme. Prices are in South African rand (e.g. R549.99). The demo storefront is called **Crimson Closet**, a placeholder name you can change in one line.
 
 <p float="left">
   <img src="docs/screenshots/discover.png" width="200" alt="Swipe deck">
@@ -48,21 +48,22 @@ xcodebuild test -project TinderLikeClothing.xcodeproj -scheme TinderLikeClothing
 
 | To change | Edit |
 | --- | --- |
-| Store name, currency, delivery prices, free-delivery threshold | `TinderLikeClothing/App/StoreConfig.swift` |
+| Store name, currency (rand by default), delivery fees (R99 standard, R199 express), free-delivery threshold (R750) | `TinderLikeClothing/App/StoreConfig.swift` |
+| How prices are written ("R2,699.99") | `TinderLikeClothing/Models/Money.swift` |
 | Home-screen name and bundle ID | Project build settings: `INFOPLIST_KEY_CFBundleDisplayName`, `PRODUCT_BUNDLE_IDENTIFIER` |
 | Colours, buttons | `TinderLikeClothing/Common/Theme.swift` and `Assets.xcassets/AccentColor` |
 | Products | `TinderLikeClothing/Resources/catalog.json` (see the format below) |
 | Where products come from | Implement `ProductRepository` (`Data/ProductRepository.swift`) to call your backend |
 | How payments are taken | Implement `PaymentService` (`Data/PaymentService.swift`) |
 
-Each product in `catalog.json` looks like this. Prices are in cents to avoid rounding errors:
+Each product in `catalog.json` looks like this. Prices are in cents to avoid rounding errors, so `89999` is R899.99:
 
 ```json
 {
   "id": "m-slim-chinos",
   "name": "Slim Stretch Chinos",
   "brand": "Northline",
-  "priceCents": 4999,
+  "priceCents": 89999,
   "department": "men",
   "category": "trousers",
   "sizes": ["28", "30", "32", "34", "36", "38"],

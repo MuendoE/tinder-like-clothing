@@ -3,7 +3,7 @@
     "id": "m-check-shirt",
     "name": "Blue & Black Check Shirt",
     "brand": "Northline",
-    "priceCents": 2999,
+    "priceCents": 54999,
     "department": "men",
     "category": "tops",
     "sizes": [
@@ -28,7 +28,7 @@
     "id": "w-floral-gown",
     "name": "Floral Evening Gown",
     "brand": "Atelier Rouge",
-    "priceCents": 12999,
+    "priceCents": 234999,
     "department": "women",
     "category": "dresses",
     "sizes": [
@@ -53,7 +53,7 @@
     "id": "m-slim-chinos",
     "name": "Slim Stretch Chinos",
     "brand": "Northline",
-    "priceCents": 4999,
+    "priceCents": 89999,
     "department": "men",
     "category": "trousers",
     "sizes": [
@@ -73,7 +73,7 @@
     "id": "u-crimson-bomber",
     "name": "Crimson Bomber Jacket",
     "brand": "Crimson Studio",
-    "priceCents": 8999,
+    "priceCents": 159999,
     "department": "unisex",
     "category": "outerwear",
     "sizes": [
@@ -94,7 +94,7 @@
     "id": "w-red-shoes",
     "name": "Red Statement Shoes",
     "brand": "Atelier Rouge",
-    "priceCents": 3499,
+    "priceCents": 64999,
     "department": "women",
     "category": "shoes",
     "sizes": [
@@ -119,7 +119,7 @@
     "id": "u-black-sunglasses",
     "name": "Black Sunglasses",
     "brand": "Shade Co.",
-    "priceCents": 2999,
+    "priceCents": 54999,
     "department": "unisex",
     "category": "accessories",
     "sizes": [
@@ -138,7 +138,7 @@
     "id": "w-tartan-dress",
     "name": "Tartan Dress",
     "brand": "Heritage",
-    "priceCents": 3999,
+    "priceCents": 69999,
     "department": "women",
     "category": "dresses",
     "sizes": [
@@ -163,7 +163,7 @@
     "id": "m-plaid-shirt",
     "name": "Buffalo Check Shirt",
     "brand": "Northline",
-    "priceCents": 3499,
+    "priceCents": 64999,
     "department": "men",
     "category": "tops",
     "sizes": [
@@ -188,7 +188,7 @@
     "id": "w-wide-leg-trousers",
     "name": "Wide Leg Trousers",
     "brand": "Atelier Rouge",
-    "priceCents": 5499,
+    "priceCents": 99999,
     "department": "women",
     "category": "trousers",
     "sizes": [
@@ -208,7 +208,7 @@
     "id": "w-blue-handbag",
     "name": "Blue Handbag",
     "brand": "Carryall",
-    "priceCents": 4999,
+    "priceCents": 89999,
     "department": "women",
     "category": "accessories",
     "sizes": [
@@ -227,7 +227,7 @@
     "id": "m-denim-jacket",
     "name": "Denim Trucker Jacket",
     "brand": "Northline",
-    "priceCents": 7499,
+    "priceCents": 134999,
     "department": "men",
     "category": "outerwear",
     "sizes": [
@@ -248,7 +248,7 @@
     "id": "w-gray-dress",
     "name": "Grey Day Dress",
     "brand": "Heritage",
-    "priceCents": 3499,
+    "priceCents": 64999,
     "department": "women",
     "category": "dresses",
     "sizes": [
@@ -273,7 +273,7 @@
     "id": "u-cargo-trousers",
     "name": "Utility Cargo Trousers",
     "brand": "Fieldwork",
-    "priceCents": 6499,
+    "priceCents": 114999,
     "department": "unisex",
     "category": "trousers",
     "sizes": [
@@ -293,7 +293,7 @@
     "id": "m-leather-watch",
     "name": "Brown Leather Strap Watch",
     "brand": "Atelier",
-    "priceCents": 8999,
+    "priceCents": 159999,
     "department": "men",
     "category": "accessories",
     "sizes": [
@@ -312,7 +312,7 @@
     "id": "w-blue-frock",
     "name": "Blue Frock Dress",
     "brand": "Heritage",
-    "priceCents": 2999,
+    "priceCents": 54999,
     "department": "women",
     "category": "dresses",
     "sizes": [
@@ -337,7 +337,7 @@
     "id": "u-crimson-tee",
     "name": "Crimson Crew Tee",
     "brand": "Crimson Studio",
-    "priceCents": 1999,
+    "priceCents": 34999,
     "department": "unisex",
     "category": "tops",
     "sizes": [
@@ -358,7 +358,7 @@
     "id": "m-straight-jeans",
     "name": "Straight Leg Jeans",
     "brand": "Northline",
-    "priceCents": 5999,
+    "priceCents": 109999,
     "department": "men",
     "category": "trousers",
     "sizes": [
@@ -378,7 +378,7 @@
     "id": "w-red-maxi-dress",
     "name": "Red Strapless Maxi Dress",
     "brand": "Atelier Rouge",
-    "priceCents": 8999,
+    "priceCents": 159999,
     "department": "women",
     "category": "dresses",
     "sizes": [
@@ -403,7 +403,7 @@
     "id": "u-classic-sunglasses",
     "name": "Classic Aviator Sunglasses",
     "brand": "Shade Co.",
-    "priceCents": 2499,
+    "priceCents": 44999,
     "department": "unisex",
     "category": "accessories",
     "sizes": [
@@ -422,7 +422,7 @@
     "id": "m-crimson-sneakers",
     "name": "Crimson Court Sneakers",
     "brand": "Crimson Studio",
-    "priceCents": 8499,
+    "priceCents": 154999,
     "department": "men",
     "category": "shoes",
     "sizes": [
@@ -443,7 +443,7 @@
     "id": "w-golden-shoes",
     "name": "Golden Evening Shoes",
     "brand": "Atelier Rouge",
-    "priceCents": 4999,
+    "priceCents": 89999,
     "department": "women",
     "category": "shoes",
     "sizes": [
@@ -468,7 +468,7 @@
     "id": "w-camel-coat",
     "name": "Camel Wool Coat",
     "brand": "Heritage",
-    "priceCents": 14999,
+    "priceCents": 269999,
     "department": "women",
     "category": "outerwear",
     "sizes": [
@@ -489,7 +489,7 @@
     "id": "m-short-sleeve-shirt",
     "name": "Floral Short Sleeve Shirt",
     "brand": "Weekend",
-    "priceCents": 1999,
+    "priceCents": 34999,
     "department": "men",
     "category": "tops",
     "sizes": [
@@ -514,7 +514,7 @@
     "id": "w-tailored-trousers",
     "name": "Tailored Wool Trousers",
     "brand": "Heritage",
-    "priceCents": 7999,
+    "priceCents": 144999,
     "department": "women",
     "category": "trousers",
     "sizes": [
@@ -534,7 +534,7 @@
     "id": "u-white-backpack",
     "name": "White Faux Leather Backpack",
     "brand": "Carryall",
-    "priceCents": 3999,
+    "priceCents": 69999,
     "department": "unisex",
     "category": "accessories",
     "sizes": [
@@ -553,7 +553,7 @@
     "id": "w-black-maxi-dress",
     "name": "Black Strapless Maxi Dress",
     "brand": "Atelier Rouge",
-    "priceCents": 7999,
+    "priceCents": 144999,
     "department": "women",
     "category": "dresses",
     "sizes": [
@@ -578,7 +578,7 @@
     "id": "m-black-trainers",
     "name": "Black Leather Trainers",
     "brand": "Northline",
-    "priceCents": 6999,
+    "priceCents": 124999,
     "department": "men",
     "category": "shoes",
     "sizes": [
@@ -599,7 +599,7 @@
     "id": "w-green-earrings",
     "name": "Green Crystal Drop Earrings",
     "brand": "Gleam",
-    "priceCents": 2999,
+    "priceCents": 54999,
     "department": "women",
     "category": "accessories",
     "sizes": [
@@ -618,7 +618,7 @@
     "id": "m-check-shirt-urban",
     "name": "Teal Check Shirt",
     "brand": "Weekend",
-    "priceCents": 2799,
+    "priceCents": 49999,
     "department": "men",
     "category": "tops",
     "sizes": [
@@ -643,7 +643,7 @@
     "id": "w-black-handbag",
     "name": "Black Handbag",
     "brand": "Carryall",
-    "priceCents": 5999,
+    "priceCents": 109999,
     "department": "women",
     "category": "accessories",
     "sizes": [
@@ -662,7 +662,7 @@
     "id": "w-knit-top",
     "name": "Ribbed Knit Top",
     "brand": "Crimson Studio",
-    "priceCents": 2499,
+    "priceCents": 44999,
     "department": "women",
     "category": "tops",
     "sizes": [
@@ -683,7 +683,7 @@
     "id": "u-green-sunglasses",
     "name": "Green Lens Aviators",
     "brand": "Shade Co.",
-    "priceCents": 3499,
+    "priceCents": 64999,
     "department": "unisex",
     "category": "accessories",
     "sizes": [
@@ -702,7 +702,7 @@
     "id": "w-sage-tiered-dress",
     "name": "Sage Tiered Dress",
     "brand": "Weekend",
-    "priceCents": 2499,
+    "priceCents": 44999,
     "department": "women",
     "category": "dresses",
     "sizes": [
@@ -727,7 +727,7 @@
     "id": "w-court-heels",
     "name": "Black Court Heels",
     "brand": "Comfort Lab",
-    "priceCents": 1999,
+    "priceCents": 34999,
     "department": "women",
     "category": "shoes",
     "sizes": [
@@ -752,7 +752,7 @@
     "id": "u-canvas-cap",
     "name": "Canvas Cap",
     "brand": "Fieldwork",
-    "priceCents": 2499,
+    "priceCents": 44999,
     "department": "unisex",
     "category": "accessories",
     "sizes": [
@@ -768,7 +768,7 @@
     "id": "w-leather-bag",
     "name": "Leather Shoulder Bag",
     "brand": "Carryall",
-    "priceCents": 12999,
+    "priceCents": 234999,
     "department": "women",
     "category": "accessories",
     "sizes": [
