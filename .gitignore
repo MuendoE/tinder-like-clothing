@@ -1,4 +1,14 @@
-
-tinder-clone/GoogleService-Info.plist
-
 .DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+.swiftpm/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Never commit backend secrets (add these when you connect a real backend)
+GoogleService-Info.plist
+*.env
