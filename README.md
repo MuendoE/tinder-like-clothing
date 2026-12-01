@@ -1,70 +1,102 @@
-# TinderCloneSwiftUI
+# Tinder-like Clothing
+
+A swipe-to-shop iPhone app for a clothing store. Shoppers swipe through products one card at a time: **right to save** an item to their wishlist, **left to pass**, or tap the **bag** button to add it straight to their bag in their size. Filters narrow the deck to Men, Women, or a category like Trousers or Accessories, and a checkout flow turns the bag into an order.
+
+Built in SwiftUI with a crimson (`#DC143C`) and white theme. The demo storefront is called **Crimson Closet**, a placeholder name you can change in one line.
 
 <p float="left">
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/swiping_example.gif" width="250">
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/create_profile.gif" width="250" />
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/create_profile_dark.gif" width="250" /> 
+  <img src="docs/screenshots/discover.png" width="200" alt="Swipe deck">
+  <img src="docs/screenshots/product.png" width="200" alt="Product details">
+  <img src="docs/screenshots/bag.png" width="200" alt="Bag">
+  <img src="docs/screenshots/checkout.png" width="200" alt="Checkout">
 </p>
 
-Tinder clone application written using SwiftUI, Firebase, Swift Package Manager and iOS 15 technologies with an MVVM architectural pattern. The app contains localizations for both English and Spanish languages and support for dark mode. Below a more detailed description of the app features.
+## Features
 
-## Login and Create Profile
+| Screen | What it does |
+| --- | --- |
+| **Discover** | Swipeable card stack with *WANT* / *PASS* stamps, tap the left/right of a photo to flip through images, undo the last swipe, haptics. |
+| **Filters** | All / Men / Women (unisex shows under both) plus Tops, Trousers, Dresses, Outerwear, Shoes, Accessories. |
+| **Product details** | Photo gallery, description, colour, size picker, add to bag, save to wishlist. |
+| **Wishlist** | Grid of everything you swiped right on. |
+| **Bag** | Quantity stepper, swipe to delete, free-delivery progress nudge. |
+| **Checkout** | Contact and delivery details (saved for next time), Standard / Express delivery, payment method, order summary. **Demo mode: no payment is taken and no card details are collected.** |
+| **Orders** | Order history with full order details. |
 
-<p float="left">
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/login_screen.png" width="250">
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/create_profile_screen_1.PNG" width="250" />
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/create_profile_screen_dark_1.PNG" width="250" /> 
-</p>
+Swipes, wishlist, bag, orders and the last-used delivery details are saved on the device, so they survive app restarts.
 
-Only Google Sign in is allowed. Either of these two actions should be performed:
-* **If the user has an account:** Click on the "Sign in with Google" button and enter valid credentials. If the login is sucessful and the account exists, the user will be redirected to the home page, otherwise, an error dialog will apear.
-* **If the user doesn't has an account:** Click on the "Create a new account button" to navigate to the "Create Profile" screen.
+## Requirements
 
-In the Create Profile screen the user will be required to complete the following actions:
-* Add at least two profile pictures. These can be obtained through the phone's photo library or the device camera. The necessary permissions are requested accordingly.
-* Provide a user name.
-* Provide a birth date. This will be used to calculate their age.
-* Provide a gender (in order to simplify profile fetching only two options are available).
-* Provide a preference: their own gender, the opposite gender or both.
+- Xcode 16 or newer (built and tested with Xcode 27.2)
+- iOS 18 or newer
+- No third-party dependencies, no Firebase, no accounts required
 
-A bio up to 500 characters is optional. The remaining amount of characters are shown as the user is typing.
+## Run it
 
-Once the information has been filled in and the user clicks on the "Sign Up with Google button", if the user didn't exist before and the creation of the account was successful, the user will be redirected to the home page, otherwise an error dialog will appear.
+1. Open `TinderLikeClothing.xcodeproj` in Xcode.
+2. Pick an iPhone simulator and press **Run** (⌘R).
 
-## Home screen
-Here the user will be able to browse through profiles and swipe left or right on them in a Tinder-like fashion. Both swipe and button click to perform these actions are supported. If a user likes a user that has liked them before, a match will be created. Once a profile has been liked or disliked it will not be shown again to that user. From here the user can access to:
-* The Edit Profile screen
-* The Messages Screen
+To start with an empty wishlist, bag and deck, add `--reset-state` under *Scheme ▸ Edit Scheme ▸ Run ▸ Arguments*.
 
-<p float="left">
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/home_screen.PNG" width="250" />
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/home_screen_dark.PNG" width="250" /> 
-</p>
+Run the tests from Xcode (⌘U) or the command line:
 
-## Edit Profile screen
-In this screen the user can modify the same fields as in the "create profile" screen except for the name and birth date. Their design is almost identical.
+```bash
+xcodebuild test -project TinderLikeClothing.xcodeproj -scheme TinderLikeClothing -destination 'platform=iOS Simulator,name=iPhone 17 Pro'
+```
 
-<p float="left">
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/edit_profile_screen_1.PNG" width="250" />
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/edit_profile_screen_2.PNG" width="250" /> 
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/edit_profile_screen_dark_1.PNG" width="250" />
-</p>
+## Make it your store
 
-## Messages screen
-Here the user will be able to see his matches and access the corresponding Chat screen to send them messages.
+| To change | Edit |
+| --- | --- |
+| Store name, currency, delivery prices, free-delivery threshold | `TinderLikeClothing/App/StoreConfig.swift` |
+| Home-screen name and bundle ID | Project build settings: `INFOPLIST_KEY_CFBundleDisplayName`, `PRODUCT_BUNDLE_IDENTIFIER` |
+| Colours, buttons | `TinderLikeClothing/Common/Theme.swift` and `Assets.xcassets/AccentColor` |
+| Products | `TinderLikeClothing/Resources/catalog.json` (see the format below) |
+| Where products come from | Implement `ProductRepository` (`Data/ProductRepository.swift`) to call your backend |
+| How payments are taken | Implement `PaymentService` (`Data/PaymentService.swift`) |
 
-<p float="left">
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/messages_screen.jpeg" width="250" />
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/messages_screen_dark.PNG" width="250" /> 
-</p>
+Each product in `catalog.json` looks like this. Prices are in cents to avoid rounding errors:
 
-## Chat Screen
-Here the user will be able to send messages to his matches and they will be updated in real time using Firebase snaphot listeners.
+```json
+{
+  "id": "m-slim-chinos",
+  "name": "Slim Stretch Chinos",
+  "brand": "Northline",
+  "priceCents": 4999,
+  "department": "men",
+  "category": "trousers",
+  "sizes": ["28", "30", "32", "34", "36", "38"],
+  "colorName": "Sand",
+  "colorHex": "C2A878",
+  "details": "Slim-fit chinos with a touch of stretch for all-day comfort.",
+  "imageURLs": ["https://…/1.jpg", "https://…/2.jpg"]
+}
+```
 
-<p float="left">
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/chat_screen.PNG" width="250" />
-  <img src="https://github.com/alejandro-piguave/tinder-clone-ios-public/blob/main/screenshots/chat_screen_dark.PNG" width="250" /> 
-</p>
+`department` is `men`, `women` or `unisex`; `category` is `tops`, `trousers`, `dresses`, `outerwear`, `shoes` or `accessories`. Products with no `imageURLs` get a drawn illustration in their colour (the optional `artworkSymbol` field picks an SF Symbol).
 
+## Project layout
 
-Note: The file "GoogleService-Info.plist" required for the project to work is missing. You will need to connect it to your own Firebase project.
+```
+TinderLikeClothing/
+  App/         App entry point, tab bar, StoreConfig
+  Models/      Product, filters, swipe deck, bag, checkout, orders (plain value types)
+  Data/        ShopStore (app state), catalogue, payments, on-device persistence
+  Features/    Discover (swipe deck), Product, Wishlist, Bag, Checkout, Orders
+  Common/      Theme, buttons, product images & artwork
+  Resources/   catalog.json
+TinderLikeClothingTests/   Swift Testing unit tests
+```
+
+## Before going live
+
+- **Real catalogue.** Point `ProductRepository` at your store's backend (Shopify Storefront API, WooCommerce, or your own API) and use your own product photography.
+- **Real payments.** Use a payment provider such as Stripe (PaymentSheet supports cards and Apple Pay) with a small server that creates each payment. Card details should never touch this app or your database.
+- **Order handling.** Send orders to your backend for fulfilment and confirmation emails; today they're only stored on the device.
+- **Accounts (optional).** Sign in with Apple lets a shopper's wishlist and orders follow them across devices.
+- **Branding.** Replace the placeholder name, icon and bundle ID. Don't use "Tinder" in your App Store listing; it's a registered trademark.
+
+## Credits
+
+- Started from [alejandro-piguave/TinderCloneSwiftUI](https://github.com/alejandro-piguave/TinderCloneSwiftUI) (MIT). The swipe card mechanics are adapted from that project; its dating, chat and Firebase features were removed. The original history is preserved in this repository.
+- Demo product photos are loaded from the free [DummyJSON](https://dummyjson.com) demo CDN and are for demonstration only. Replace them with your own before release.

@@ -1,0 +1,786 @@
+[
+  {
+    "id": "m-check-shirt",
+    "name": "Blue & Black Check Shirt",
+    "brand": "Northline",
+    "priceCents": 2999,
+    "department": "men",
+    "category": "tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Blue / Black",
+    "colorHex": "2B4C7E",
+    "details": "A classic check shirt in soft, breathable cotton. Smart enough for the office, relaxed enough for the weekend.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-%26-black-check-shirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-%26-black-check-shirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-%26-black-check-shirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-%26-black-check-shirt/4.webp"
+    ]
+  },
+  {
+    "id": "w-floral-gown",
+    "name": "Floral Evening Gown",
+    "brand": "Atelier Rouge",
+    "priceCents": 12999,
+    "department": "women",
+    "category": "dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Black Floral",
+    "colorHex": "1C1C1E",
+    "details": "An off-the-shoulder, floor-length gown with a painterly floral print on black. Made for formal events and special occasions.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women%27s-gown/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women%27s-gown/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women%27s-gown/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women%27s-gown/4.webp"
+    ]
+  },
+  {
+    "id": "m-slim-chinos",
+    "name": "Slim Stretch Chinos",
+    "brand": "Northline",
+    "priceCents": 4999,
+    "department": "men",
+    "category": "trousers",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colorName": "Sand",
+    "colorHex": "C2A878",
+    "details": "Slim-fit chinos with a touch of stretch for all-day comfort. A wardrobe workhorse that pairs with everything.",
+    "imageURLs": []
+  },
+  {
+    "id": "u-crimson-bomber",
+    "name": "Crimson Bomber Jacket",
+    "brand": "Crimson Studio",
+    "priceCents": 8999,
+    "department": "unisex",
+    "category": "outerwear",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Crimson",
+    "colorHex": "DC143C",
+    "details": "A lightweight bomber in our signature crimson with ribbed cuffs and a zip front. Layer it over anything.",
+    "imageURLs": [],
+    "artworkSymbol": "jacket.fill"
+  },
+  {
+    "id": "w-red-shoes",
+    "name": "Red Statement Shoes",
+    "brand": "Atelier Rouge",
+    "priceCents": 3499,
+    "department": "women",
+    "category": "shoes",
+    "sizes": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colorName": "Red",
+    "colorHex": "C8102E",
+    "details": "Bold red shoes that make a statement, whether you're heading to a party or adding a pop of colour to everyday looks.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/4.webp"
+    ]
+  },
+  {
+    "id": "u-black-sunglasses",
+    "name": "Black Sunglasses",
+    "brand": "Shade Co.",
+    "priceCents": 2999,
+    "department": "unisex",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Black",
+    "colorHex": "1C1C1E",
+    "details": "A sleek black frame with tinted, UV-protective lenses. Timeless and easy to wear.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/3.webp"
+    ]
+  },
+  {
+    "id": "w-tartan-dress",
+    "name": "Tartan Dress",
+    "brand": "Heritage",
+    "priceCents": 3999,
+    "department": "women",
+    "category": "dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Black & White Tartan",
+    "colorHex": "3A3A40",
+    "details": "A classic black and white tartan dress finished with a bow at the waist. Timeless and polished for autumn and winter.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/tartan-dress/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/tartan-dress/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/tartan-dress/4.webp"
+    ]
+  },
+  {
+    "id": "m-plaid-shirt",
+    "name": "Buffalo Check Shirt",
+    "brand": "Northline",
+    "priceCents": 3499,
+    "department": "men",
+    "category": "tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Red / Black",
+    "colorHex": "B22222",
+    "details": "A red and black buffalo check shirt with a comfortable, relaxed fit. A wardrobe essential for casual days.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/4.webp"
+    ]
+  },
+  {
+    "id": "w-wide-leg-trousers",
+    "name": "Wide Leg Trousers",
+    "brand": "Atelier Rouge",
+    "priceCents": 5499,
+    "department": "women",
+    "category": "trousers",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Crimson",
+    "colorHex": "DC143C",
+    "details": "Fluid, high-waisted wide-leg trousers that move with you. Dress them up with heels or down with trainers.",
+    "imageURLs": []
+  },
+  {
+    "id": "w-blue-handbag",
+    "name": "Blue Handbag",
+    "brand": "Carryall",
+    "priceCents": 4999,
+    "department": "women",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Blue",
+    "colorHex": "2F6DB5",
+    "details": "A spacious everyday handbag in vibrant blue with multiple compartments to keep you organised.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women%27s-handbag/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women%27s-handbag/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women%27s-handbag/3.webp"
+    ]
+  },
+  {
+    "id": "m-denim-jacket",
+    "name": "Denim Trucker Jacket",
+    "brand": "Northline",
+    "priceCents": 7499,
+    "department": "men",
+    "category": "outerwear",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Mid Blue",
+    "colorHex": "4A6A9B",
+    "details": "A rugged denim jacket with a classic trucker cut that only gets better with wear.",
+    "imageURLs": [],
+    "artworkSymbol": "jacket.fill"
+  },
+  {
+    "id": "w-gray-dress",
+    "name": "Grey Day Dress",
+    "brand": "Heritage",
+    "priceCents": 3499,
+    "department": "women",
+    "category": "dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Grey",
+    "colorHex": "8E8E93",
+    "details": "A versatile grey dress that can be dressed up or down. A true wardrobe staple.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/gray-dress/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/gray-dress/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/gray-dress/4.webp"
+    ]
+  },
+  {
+    "id": "u-cargo-trousers",
+    "name": "Utility Cargo Trousers",
+    "brand": "Fieldwork",
+    "priceCents": 6499,
+    "department": "unisex",
+    "category": "trousers",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colorName": "Olive",
+    "colorHex": "5B6B3A",
+    "details": "Relaxed cargo trousers with roomy utility pockets, cut from durable cotton twill.",
+    "imageURLs": []
+  },
+  {
+    "id": "m-leather-watch",
+    "name": "Brown Leather Strap Watch",
+    "brand": "Atelier",
+    "priceCents": 8999,
+    "department": "men",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Brown",
+    "colorHex": "6B4226",
+    "details": "A classic timepiece with a genuine leather strap and a clean, minimal dial.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/3.webp"
+    ]
+  },
+  {
+    "id": "w-blue-frock",
+    "name": "Blue Frock Dress",
+    "brand": "Heritage",
+    "priceCents": 2999,
+    "department": "women",
+    "category": "dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Blue",
+    "colorHex": "2F6DB5",
+    "details": "A charming dress in vibrant blue with a comfortable cut. Easy elegance for any occasion.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/blue-frock/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/blue-frock/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/blue-frock/4.webp"
+    ]
+  },
+  {
+    "id": "u-crimson-tee",
+    "name": "Crimson Crew Tee",
+    "brand": "Crimson Studio",
+    "priceCents": 1999,
+    "department": "unisex",
+    "category": "tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Crimson",
+    "colorHex": "DC143C",
+    "details": "Our signature crew-neck tee in heavyweight organic cotton. Everyday essential, signature colour.",
+    "imageURLs": [],
+    "artworkSymbol": "tshirt.fill"
+  },
+  {
+    "id": "m-straight-jeans",
+    "name": "Straight Leg Jeans",
+    "brand": "Northline",
+    "priceCents": 5999,
+    "department": "men",
+    "category": "trousers",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colorName": "Indigo",
+    "colorHex": "2E3F6E",
+    "details": "Straight-leg jeans in rigid indigo denim that breaks in beautifully over time.",
+    "imageURLs": []
+  },
+  {
+    "id": "w-red-maxi-dress",
+    "name": "Red Strapless Maxi Dress",
+    "brand": "Atelier Rouge",
+    "priceCents": 8999,
+    "department": "women",
+    "category": "dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Red",
+    "colorHex": "C8102E",
+    "details": "A head-turning strapless maxi dress in bold red with a fitted bodice and flowing skirt.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/4.webp"
+    ]
+  },
+  {
+    "id": "u-classic-sunglasses",
+    "name": "Classic Aviator Sunglasses",
+    "brand": "Shade Co.",
+    "priceCents": 2499,
+    "department": "unisex",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Silver",
+    "colorHex": "8E8E93",
+    "details": "Timeless silver aviators with gradient, UV-protective lenses that suit every face and every outfit.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/3.webp"
+    ]
+  },
+  {
+    "id": "m-crimson-sneakers",
+    "name": "Crimson Court Sneakers",
+    "brand": "Crimson Studio",
+    "priceCents": 8499,
+    "department": "men",
+    "category": "shoes",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colorName": "Crimson",
+    "colorHex": "DC143C",
+    "details": "Low-top court sneakers in crimson leather with a cushioned sole for all-day wear.",
+    "imageURLs": [],
+    "artworkSymbol": "shoe.fill"
+  },
+  {
+    "id": "w-golden-shoes",
+    "name": "Golden Evening Shoes",
+    "brand": "Atelier Rouge",
+    "priceCents": 4999,
+    "department": "women",
+    "category": "shoes",
+    "sizes": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colorName": "Gold",
+    "colorHex": "C9A227",
+    "details": "Glamorous golden shoes that add a touch of luxury to evening looks.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/4.webp"
+    ]
+  },
+  {
+    "id": "w-camel-coat",
+    "name": "Camel Wool Coat",
+    "brand": "Heritage",
+    "priceCents": 14999,
+    "department": "women",
+    "category": "outerwear",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Camel",
+    "colorHex": "B5835A",
+    "details": "A tailored wool-blend coat in warm camel with a clean, longline cut. An investment piece for every season.",
+    "imageURLs": [],
+    "artworkSymbol": "coat.fill"
+  },
+  {
+    "id": "m-short-sleeve-shirt",
+    "name": "Floral Short Sleeve Shirt",
+    "brand": "Weekend",
+    "priceCents": 1999,
+    "department": "men",
+    "category": "tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Blue Floral",
+    "colorHex": "2F5D9E",
+    "details": "A breezy short-sleeve shirt in a bold blue floral print. Laid-back but polished for warm days.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/4.webp"
+    ]
+  },
+  {
+    "id": "w-tailored-trousers",
+    "name": "Tailored Wool Trousers",
+    "brand": "Heritage",
+    "priceCents": 7999,
+    "department": "women",
+    "category": "trousers",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Charcoal",
+    "colorHex": "3A3A40",
+    "details": "Sharp, tailored trousers in a soft wool blend with a pressed crease. Workwear, perfected.",
+    "imageURLs": []
+  },
+  {
+    "id": "u-white-backpack",
+    "name": "White Faux Leather Backpack",
+    "brand": "Carryall",
+    "priceCents": 3999,
+    "department": "unisex",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "White",
+    "colorHex": "D9D4CB",
+    "details": "A sleek, practical backpack in white faux leather with plenty of room for the day.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/3.webp"
+    ]
+  },
+  {
+    "id": "w-black-maxi-dress",
+    "name": "Black Strapless Maxi Dress",
+    "brand": "Atelier Rouge",
+    "priceCents": 7999,
+    "department": "women",
+    "category": "dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Black",
+    "colorHex": "1C1C1E",
+    "details": "A sleek strapless maxi dress in classic black. Effortless evening elegance.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/4.webp"
+    ]
+  },
+  {
+    "id": "m-black-trainers",
+    "name": "Black Leather Trainers",
+    "brand": "Northline",
+    "priceCents": 6999,
+    "department": "men",
+    "category": "shoes",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "colorName": "Black",
+    "colorHex": "2B2B2E",
+    "details": "Minimal black leather trainers with tonal laces. Smart enough for the office.",
+    "imageURLs": [],
+    "artworkSymbol": "shoe.fill"
+  },
+  {
+    "id": "w-green-earrings",
+    "name": "Green Crystal Drop Earrings",
+    "brand": "Gleam",
+    "priceCents": 2999,
+    "department": "women",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Green",
+    "colorHex": "2E8B57",
+    "details": "Dazzling earrings featuring a vibrant green crystal. An instant upgrade for any outfit.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/3.webp"
+    ]
+  },
+  {
+    "id": "m-check-shirt-urban",
+    "name": "Teal Check Shirt",
+    "brand": "Weekend",
+    "priceCents": 2799,
+    "department": "men",
+    "category": "tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Teal Check",
+    "colorHex": "3E7C7A",
+    "details": "A versatile check shirt that adds a smart, polished touch to everyday looks.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/4.webp"
+    ]
+  },
+  {
+    "id": "w-black-handbag",
+    "name": "Black Handbag",
+    "brand": "Carryall",
+    "priceCents": 5999,
+    "department": "women",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Black",
+    "colorHex": "1C1C1E",
+    "details": "A classic black handbag with a timeless shape that goes with everything.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/3.webp"
+    ]
+  },
+  {
+    "id": "w-knit-top",
+    "name": "Ribbed Knit Top",
+    "brand": "Crimson Studio",
+    "priceCents": 2499,
+    "department": "women",
+    "category": "tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Rose",
+    "colorHex": "D46A7E",
+    "details": "A soft, fitted ribbed knit top. Tuck it in, layer it up, or wear it on its own.",
+    "imageURLs": [],
+    "artworkSymbol": "tshirt.fill"
+  },
+  {
+    "id": "u-green-sunglasses",
+    "name": "Green Lens Aviators",
+    "brand": "Shade Co.",
+    "priceCents": 3499,
+    "department": "unisex",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Green",
+    "colorHex": "2E5E4E",
+    "details": "Aviators with green-tinted lenses that add a little vibrancy to your eyewear collection.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/3.webp"
+    ]
+  },
+  {
+    "id": "w-sage-tiered-dress",
+    "name": "Sage Tiered Dress",
+    "brand": "Weekend",
+    "priceCents": 2499,
+    "department": "women",
+    "category": "dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colorName": "Sage",
+    "colorHex": "7FA08F",
+    "details": "A playful tiered dress in soft sage green that combines comfort and style for days out.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/short-frock/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/short-frock/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/short-frock/4.webp"
+    ]
+  },
+  {
+    "id": "w-court-heels",
+    "name": "Black Court Heels",
+    "brand": "Comfort Lab",
+    "priceCents": 1999,
+    "department": "women",
+    "category": "shoes",
+    "sizes": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colorName": "Black",
+    "colorHex": "1C1C1E",
+    "details": "Classic pointed court heels in black. The polished finish for workwear and evenings out.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-%26-brown-slipper/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-%26-brown-slipper/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-%26-brown-slipper/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-%26-brown-slipper/4.webp"
+    ]
+  },
+  {
+    "id": "u-canvas-cap",
+    "name": "Canvas Cap",
+    "brand": "Fieldwork",
+    "priceCents": 2499,
+    "department": "unisex",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Navy",
+    "colorHex": "1F2A44",
+    "details": "A washed canvas baseball cap with an adjustable strap. Effortless finishing touch.",
+    "imageURLs": [],
+    "artworkSymbol": "hat.cap.fill"
+  },
+  {
+    "id": "w-leather-bag",
+    "name": "Leather Shoulder Bag",
+    "brand": "Carryall",
+    "priceCents": 12999,
+    "department": "women",
+    "category": "accessories",
+    "sizes": [
+      "One Size"
+    ],
+    "colorName": "Tan",
+    "colorHex": "A0522D",
+    "details": "A luxurious leather shoulder bag with a timeless design and durable craftsmanship.",
+    "imageURLs": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women%27s-leather-bag/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women%27s-leather-bag/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women%27s-leather-bag/3.webp"
+    ]
+  }
+]
